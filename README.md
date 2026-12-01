@@ -55,4 +55,4 @@ A pesar de que empecé la materia confiado y algo aburrido porque, personalmente
 
 Lo que más me gustó fue cuando implementamos bases de datos, ya que se juntaron varias cosas que aprendí en la clase de Bases de Datos y fue genial ver cómo se podían juntar ambas cosas en este último proyecto. Hasta cierto punto, lo que no me gustó y podría mejorar fue la gran dependencia que tuve de la IA para crear y entender las últimas partes.
 
-Cosas que si aprendí fue streamlite y me familiaricé aun más con lo que es el algoritmo Dijkstra, SQLite y los nodos.
+Algo que sí aprendí fue Streamlit, y me familiaricé aún más con el algoritmo de Dijkstra, SQLite y los nodos.

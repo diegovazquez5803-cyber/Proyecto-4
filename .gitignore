@@ -1,0 +1,10 @@
+# Caché de Python (se regenera al ejecutar)
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos del sistema
+.DS_Store
