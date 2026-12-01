@@ -1,0 +1,7 @@
+# Librerías externas del proyecto (sqlite3 no se instala: viene con Python)
+
+# Interfaz web: pestañas, formularios, selectores, tablas y mapa del grafo
+streamlit==1.66.1
+
+# Convierte el resultado de las consultas SQL (JOIN) en tablas DataFrame
+pandas==3.0.1
